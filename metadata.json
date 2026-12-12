@@ -1,0 +1,6 @@
+{
+  "name": "Bubble Math",
+  "description": "A playful math arcade game where players pop gently rising, iridescent soap bubbles with the right answers across Easy, Medium, and Hard difficulties.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
